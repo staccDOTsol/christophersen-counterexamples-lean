@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # christophersen-counterexamples-lean
 
 Standalone, zero-import Lean `4.37.1` formalization of the exact finite combinatorial, Gaussian-binomial, `F_2` binary-matrix rank, and invariant certificates of `arXiv:2612.44121` (Viktor Lopatkin, *"Jets, differential constants and vector fields on fat points: Counterexamples to Christophersen's conjecture"*, December 28, 2026).
