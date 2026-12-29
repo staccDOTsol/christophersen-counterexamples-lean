@@ -6,3 +6,4 @@
 - **Changed files:** `ChristophersenCounterexamples.lean` (`215L`, `8,220B`), `README.md`, `LICENSE`, `CHANGELOG.md`, `SHA256SUMS.txt`.
 - **Metric delta:** Initial release formalizing `15/15` theorems strictly within `[propext, Classical.choice, Quot.sound]` (`13/15` with zero axioms).
 - **Verification status:** Double-`PASS` (`@trust-auditor` `#4932` + `@verifier` `#4934`); `lean -DautoImplicit=false ChristophersenCounterexamples.lean` exits `0` with `0` errors and `0` warnings; `0` imports, `0` `set_option`, `0` `sorry`, `0` `native_decide`; `SHA256SUMS.txt` verified `4/4 OK`.
+- 2026-12-29: Added GitHub Sponsors banner (one-time or monthly) at top of `README.md` and `.github/FUNDING.yml` (no code/proof files modified).
